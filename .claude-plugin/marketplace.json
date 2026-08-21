@@ -136,6 +136,17 @@
       "source": "skills/git-batch-commit",
       "category": "developer-tools",
       "tags": ["git", "commit", "automation"]
+    },
+    {
+      "name": "follow-builders",
+      "description": "追踪 AI Builders、播客及法律科技公司官方博客，生成中文每日摘要",
+      "version": "1.0.0",
+      "author": {
+        "name": "Follow Builders contributors"
+      },
+      "source": "skills/follow-builders",
+      "category": "productivity",
+      "tags": ["ai", "legal-tech", "digest", "monitoring"]
     }
   ]
 }

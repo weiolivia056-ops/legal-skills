@@ -1,0 +1,54 @@
+{
+  "blogs": [
+    {
+      "name": "Harvey Blog",
+      "indexUrl": "https://www.harvey.ai/blog",
+      "sitemapUrl": "https://www.harvey.ai/sitemap.xml",
+      "articlePrefixes": ["https://www.harvey.ai/blog/"]
+    },
+    {
+      "name": "Legora Blog",
+      "indexUrl": "https://legora.com/blog",
+      "articlePrefixes": ["https://legora.com/blog/"]
+    },
+    {
+      "name": "Thomson Reuters CoCounsel",
+      "indexUrl": "https://www.thomsonreuters.com/en-us/posts/innovation-topics/cocounsel/",
+      "articlePrefixes": ["https://www.thomsonreuters.com/en-us/posts/innovation/"]
+    },
+    {
+      "name": "LexisNexis Insights",
+      "indexUrl": "https://www.lexisnexis.com/community/insights/legal/b/product-features/",
+      "articlePrefixes": [
+        "https://www.lexisnexis.com/community/insights/legal/b/product-features/posts/"
+      ]
+    },
+    {
+      "name": "vLex Vincent Updates",
+      "indexUrl": "https://support.vlex.com/vincent-by-vlex/vincent/whats-new-release-notes-and-updates/reviewing-product-updates-and-release-notes",
+      "articlePrefixes": [
+        "https://support.vlex.com/vincent-by-vlex/vincent/whats-new-release-notes-and-updates/"
+      ],
+      "includeIndex": true
+    },
+    {
+      "name": "Spellbook Blog",
+      "indexUrl": "https://spellbook.com/blog",
+      "articlePrefixes": ["https://spellbook.com/blog/"]
+    },
+    {
+      "name": "LegalOn Blog",
+      "indexUrl": "https://www.legalontech.com/blog",
+      "articlePrefixes": ["https://www.legalontech.com/post/"]
+    },
+    {
+      "name": "Luminance Blog",
+      "indexUrl": "https://www.luminance.com/resources/blog/",
+      "sitemapUrl": "https://www.luminance.com/blog-sitemap1.xml",
+      "articlePrefixes": [
+        "https://www.luminance.com/resources/blog/",
+        "https://www.luminance.com/press/"
+      ]
+    }
+  ]
+}
